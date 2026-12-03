@@ -7,7 +7,7 @@ mengirim angkanya sebagai paket radio; node **penerima** di rumah
 mendengarkan paket itu dan menampilkannya di LCD — tanpa WiFi, tanpa
 internet, tanpa kabel.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://youtube.com/shorts/dPwmHpn7lag
 
 ## Angka yang dipakai alat ini
 
